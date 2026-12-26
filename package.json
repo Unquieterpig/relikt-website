@@ -22,7 +22,7 @@
     "lodash.debounce": "^4.0.8",
     "lodash.kebabcase": "^4.1.1",
     "nanoid": "^5.1.16",
-    "next": "^15.5.27",
+    "next": "^15.5.31",
     "next-themes": "^0.2.1",
     "postcss": "^8.5.28",
     "react": "^18.2.0",
@@ -31,7 +31,7 @@
     "react-firebase-hooks": "^5.1.1",
     "react-hook-form": "^7.45.2",
     "react-hot-toast": "^1.0.2",
-    "react-markdown": "^5.0.3",
+    "react-markdown": "^10.1.0",
     "stripe": "^14.5.0",
     "tailwindcss": "^3.3.5"
   },
@@ -42,8 +42,10 @@
     "next": {
       "postcss": "$postcss"
     },
-    "undici@6": "^6.29.0",
-    "@grpc/grpc-js@1": "^1.14.5"
+    "undici@6": "^6.29.2",
+    "@grpc/grpc-js@1": "^1.14.5",
+    "node-forge@1": "^1.4.5",
+    "websocket-driver": "^0.8.3"
   },
   "engines": {
     "node": ">=20.9.0"

@@ -24,9 +24,9 @@ export default function PostContent({ post }) {
       <Divider />
       <Spacer y={1} />
 
-      <ReactMarkdown className="prose dark:prose-invert">
-        {post?.content}
-      </ReactMarkdown>
+      <div className="prose dark:prose-invert">
+        <ReactMarkdown>{post?.content}</ReactMarkdown>
+      </div>
     </div>
   );
 }

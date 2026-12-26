@@ -107,9 +107,9 @@ function PostForm({ defaultValues, postRef, preview }) {
       {preview && (
         <Card>
           <CardBody>
-            <ReactMarkdown className="prose dark:prose-invert">
-              {watch("content")}
-            </ReactMarkdown>
+            <div className="prose dark:prose-invert">
+              <ReactMarkdown>{watch("content")}</ReactMarkdown>
+            </div>
           </CardBody>
         </Card>
       )}
